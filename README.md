@@ -84,7 +84,7 @@ O guia cobre personalização (cores, marcadores, títulos, legendas, grade), ou
 | Material | Arquivo / link |
 |---|---|
 | Mapa mental "Análise Dados Mapa Mental" | [`materiais/mapa-mental.png`](materiais/mapa-mental.png) |
-| Apresentação de slides "A Refinaria de Dados" (13 slides) | [`materiais/slides-a-refinaria-de-dados.pdf`](materiais/slides-a-refinaria-de-dados.pdf) |
+| Apresentação de slides "A Refinaria de Dados" (13 slides) | [`materiais/browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf`](materiais/browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf) |
 | Guia de estudos completo | [Google Docs — Guia de Estudos Completo: Análise de Dados e Computação Científica com Python, Pandas e NumPy](https://docs.google.com/document/d/1migXqnzoKeoAVMoygtDN_HDMZQkMaUguomrNmTe2u54/edit) |
 | Resumo em Áudio | Em geração no Estúdio do notebook (formato "Análise detalhada", em português, para iniciantes) |
 
@@ -95,7 +95,7 @@ O guia cobre personalização (cores, marcadores, títulos, legendas, grade), ou
 ├── README.md
 └── materiais/
     ├── mapa-mental.png
-    └── slides-a-refinaria-de-dados.pdf
+    └── browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf
 ```
 
 ---
