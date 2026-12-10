@@ -86,7 +86,7 @@ O guia cobre personalização (cores, marcadores, títulos, legendas, grade), ou
 | Mapa mental "Análise Dados Mapa Mental" | [`materiais/mapa-mental.png`](materiais/mapa-mental.png) |
 | Apresentação de slides "A Refinaria de Dados" (13 slides) | [`materiais/browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf`](materiais/browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf) |
 | Guia de estudos completo | [Google Docs — Guia de Estudos Completo: Análise de Dados e Computação Científica com Python, Pandas e NumPy](https://docs.google.com/document/d/1migXqnzoKeoAVMoygtDN_HDMZQkMaUguomrNmTe2u54/edit) |
-| Resumo em Áudio "Como sair das planilhas travadas com Python" (28:48, Deep Dive) | [`materiais/browser-download-20261209T212117.856934662Z-3-Como_sair_das_planilhas_travadas_com_Python.m4a`](materiais/browser-download-20261209T212117.856934662Z-3-Como_sair_das_planilhas_travadas_com_Python.m4a) |
+| Resumo em Áudio "Como sair das planilhas travadas com Python" (28:48, Deep Dive) — áudio gerado por IA pelo NotebookLM (Deep Dive), com vozes sintéticas; não é a voz do autor e não foi gravado por Rhalldney. | [`materiais/Como-sair-das-planilhas-travadas-com-Python.m4a`](materiais/Como-sair-das-planilhas-travadas-com-Python.m4a) |
 
 ## 📁 Estrutura do repositório
 
@@ -96,7 +96,7 @@ O guia cobre personalização (cores, marcadores, títulos, legendas, grade), ou
 └── materiais/
     ├── mapa-mental.png
     ├── browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf
-    └── browser-download-20261209T212117.856934662Z-3-Como_sair_das_planilhas_travadas_com_Python.m4a
+    └── Como-sair-das-planilhas-travadas-com-Python.m4a
 ```
 
 ---
