@@ -1,104 +1,67 @@
-# Segundo Cérebro — Python para Análise de Dados
+# Segundo cérebro: Python e análise de dados
 
-Projeto do bootcamp **Accenture – Python para Análise e Automação de Dados** (DIO), criado em 09/12/2026 com o **NotebookLM (Gemini Notebook)**, a ferramenta de IA do Google que responde com base apenas nas fontes do notebook e cita cada informação.
+Este repositório guarda o meu material de estudo de Python para análise de dados. A ideia é simples: sair das planilhas travadas e passar a resolver as coisas com código.
 
-> 🔗 **Notebook (acesso por link):** https://notebook.google.com/notebook/9a0145c8-5b0a-4205-b735-2253a609f98d
+Aqui tem 7 notebooks, do básico até a análise completa de um conjunto de dados, os scripts em Python com as mesmas análises e os arquivos de dados usados nos exercícios.
 
-## 🎯 Tema e objetivo
+## O que eu estudei
 
-Tema: **Python para Análise de Dados**.
+Os notebooks seguem esta ordem:
 
-Objetivo: construir um "segundo cérebro" — um espaço único de estudo em português, para quem está começando em análise de dados, reunindo fontes confiáveis, respostas citadas e materiais de estudo gerados por IA (mapa mental, slides, guia de estudos e resumo em áudio) sobre as três bibliotecas-base do ecossistema: **pandas**, **NumPy** e **Matplotlib**.
+- `00_primeiros_passos_pandas.ipynb` — primeiros passos com pandas e como ler um CSV
+- `01_limpeza_dados.ipynb` — limpeza de dados: datas, valores, valores em branco e duplicados
+- `02_groupby_pivot.ipynb` — groupby, tabelas dinâmicas e perguntas com dados
+- `03_visualizacao_dados.ipynb` — gráficos com matplotlib e seaborn
+- `04_analise_kaggle_dataset.ipynb` — análise com um dataset da Kaggle
+- `05_analise_dataset_repositorio.ipynb` — análise com um dataset do repositório
+- `06_analise_completa_projeto.ipynb` — análise completa, do começo ao fim
 
-## 📚 Fontes utilizadas (8 fontes ativas)
+Os scripts `00_primeiros_passos.py` até `06_analise_completa.py` fazem a mesma coisa que os notebooks, mas em Python puro, para rodar direto no terminal.
 
-As fontes foram escolhidas por serem documentação oficial ou tutoriais de referência, mantidos pelos próprios projetos ou por plataformas de ensino reconhecidas — por isso confio nelas:
+## Dados
 
-| Fonte | Por que confio |
-|---|---|
-| [O tutorial do Python — Documentação Python 3.15.3](https://docs.python.org/pt-br/3/tutorial/) | Documentação oficial do Python, em português |
-| [10 minutes to pandas — pandas 3.1.2 documentation](https://pandas.pydata.org/docs/user_guide/10min.html) | Documentação oficial do pandas |
-| [NumPy: the absolute basics for beginners — NumPy v2.5 Manual](https://numpy.org/doc/stable/user/absolute_beginners.html) | Documentação oficial do NumPy |
-| [Quick start guide — Matplotlib 3.11.2 documentation](https://matplotlib.org/stable/users/explain/quick_start.html) | Documentação oficial do Matplotlib |
-| [Learn Python — Kaggle](https://www.kaggle.com/learn/python) | Curso gratuito da Kaggle, plataforma de dados reconhecida |
-| Complete Python Pandas Data Science Tutorial! (2025 Updated Edition) — vídeo no YouTube | Tutorial prático atualizado de pandas |
-| Pandas para Iniciantes: Como Analisar Dados em Python em 20 MINUTOS — vídeo no YouTube | Tutorial introdutório em português |
-| Aprenda Análise de Dados com Python em 10min (para Iniciantes) — vídeo no YouTube | Tutorial rápido em português |
+- `datasets/vendas_supermercado.csv` — 1000 vendas do supermercado
+- `datasets/vendas_ecommerce.csv` — 1000 vendas de e-commerce
+- `relatorio_vendas_inconsistentes.csv` — 28 problemas encontrados na limpeza dos dados
 
-> ⚠️ A fonte Real Python (https://realpython.com/python-data-analysis/) foi tentada, mas o NotebookLM não conseguiu importá-la ("Não foi possível importar esta página da Web devido a restrições de fonte"), por isso ela **não** faz parte das fontes ativas.
+## Áudio
 
-## 🧭 Diretriz dada ao notebook
+Também tem um áudio, "Como sair das planilhas travadas com Python", em `materiais/Como-sair-das-planilhas-travadas-com-Python.m4a`.
 
-> "Comporte-se como um especialista em Python para análise de dados. Responda sempre em português, com base apenas nas fontes deste notebook, citando a fonte de cada informação. Explique com exemplos práticos de código Python usando pandas, NumPy e Matplotlib, e organize as respostas de forma didática para quem está começando em análise de dados."
+Ele foi gerado por IA no NotebookLM, com vozes sintéticas, e não é a minha voz. Deixei ele aqui como material de estudo.
 
-## 💬 Perguntas feitas e respostas (resumo)
+[Ouvir o áudio](materiais/Como-sair-das-planilhas-travadas-com-Python.m4a)
 
-Todas as respostas foram dadas pelo notebook com citações das fontes acima.
+## Como rodar
 
-### 1. Visão geral das bibliotecas
+Precisa de Python 3.10 ou mais novo.
 
-O notebook apresentou as três bibliotecas principais: **NumPy** (arrays e cálculos científicos de alta performance), **pandas** (tabelas — Series e DataFrames — para manipulação de dados) e **Matplotlib** (gráficos a partir de Figure e Axes), além de opções para programar sem instalar nada, como o Google Colab e o Jupyter Notebook.
-
-*Fontes: Learn Python (Kaggle); Complete Python Pandas Data Science Tutorial; Pandas para Iniciantes; NumPy: the absolute basics for beginners; 10 minutes to pandas; Quick start guide — Matplotlib.*
-
-### 2. Como carregar dados de um arquivo CSV com pandas?
-
-```python
-import pandas as pd
-
-df = pd.read_csv("foo.csv")  # arquivo na mesma pasta do código
-tabela = pd.read_csv("clientesbanco.csv", encoding="latin1")  # corrige acentos em arquivos em português
-dados = pd.read_csv("music.csv", header=0)  # define a primeira linha como cabeçalho
-display(tabela)  # exibe a tabela em notebooks
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-Também é possível carregar só algumas colunas (`usecols`), carregar direto de uma URL e depois limpar os dados com `dropna()` / `fillna()`.
+No Windows, o comando para ativar o ambiente é `.venv\Scripts\activate`.
 
-*Fontes: Aprenda Análise de Dados com Python em 10min; Complete Python Pandas Data Science Tutorial; Pandas para Iniciantes.*
+Para abrir os notebooks:
 
-### 3. Como criar e manipular arrays no NumPy?
-
-A estrutura central é o `ndarray`, criado com `np.array()`, `np.zeros()`, `np.ones()` ou `np.random.default_rng()`. Atributos como `ndim`, `shape` e `size` descrevem o array; indexação e slicing funcionam a partir do índice 0 — com atenção: o slicing retorna uma **view** (alterar a fatia altera o original; use `.copy()` para uma cópia independente). Há ainda `reshape()`, `transpose()`, `sort()`, `np.concatenate()`, broadcasting e agregações como `sum()`, `mean()` e `max()` por eixo.
-
-*Fonte: NumPy: the absolute basics for beginners — NumPy v2.5 Manual.*
-
-### 4. Como fazer gráficos com Matplotlib?
-
-Todo gráfico é construído a partir de uma `Figure` (a figura inteira) que contém um ou mais `Axes` (a área onde os dados são desenhados), com `Axis` e `Artist` completando a estrutura. O estilo recomendado é o orientado a objetos:
-
-```python
-import matplotlib.pyplot as plt
-import numpy as np
-
-fig, ax = plt.subplots()   # cria Figure com um Axes
-ax.plot([1, 2, 3, 4])      # desenha uma linha
-plt.show()
+```bash
+jupyter notebook
 ```
 
-O guia cobre personalização (cores, marcadores, títulos, legendas, grade), outros tipos de gráfico (`ax.hist`, `ax.bar`, `ax.scatter`), subplots (`plt.subplots(2, 2)`, `plt.subplot_mosaic`) e a integração com NumPy e com o `.plot()` do pandas.
+Para rodar um script direto no terminal:
 
-*Fontes: Quick start guide — Matplotlib 3.11.2 documentation; NumPy: the absolute basics for beginners; 10 minutes to pandas.*
-
-## 🧰 Materiais gerados no Estúdio
-
-| Material | Arquivo / link |
-|---|---|
-| Mapa mental "Análise Dados Mapa Mental" | [`materiais/mapa-mental.png`](materiais/mapa-mental.png) |
-| Apresentação de slides "A Refinaria de Dados" (13 slides) | [`materiais/browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf`](materiais/browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf) |
-| Guia de estudos completo | [Google Docs — Guia de Estudos Completo: Análise de Dados e Computação Científica com Python, Pandas e NumPy](https://docs.google.com/document/d/1migXqnzoKeoAVMoygtDN_HDMZQkMaUguomrNmTe2u54/edit) |
-| Resumo em Áudio "Como sair das planilhas travadas com Python" (28:48, Deep Dive) — áudio gerado por IA pelo NotebookLM (Deep Dive), com vozes sintéticas; não é a voz do autor e não foi gravado por Rhalldney. | [`materiais/Como-sair-das-planilhas-travadas-com-Python.m4a`](materiais/Como-sair-das-planilhas-travadas-com-Python.m4a) |
-
-## 📁 Estrutura do repositório
-
-```
-.
-├── README.md
-└── materiais/
-    ├── mapa-mental.png
-    ├── browser-download-20261209T205700.267602276Z-1-A_Refinaria_de_Dados.pdf
-    └── Como-sair-das-planilhas-travadas-com-Python.m4a
+```bash
+python scripts/00_primeiros_passos.py
 ```
 
----
+## Tecnologias
 
-*Projeto do bootcamp Accenture – Python para Análise e Automação de Dados (DIO) · Desafio "Acelere sua aprendizagem com IA: explore o poder do NotebookLM" · Dezembro/2026.*
+- Python 3.10+
+- pandas, NumPy, matplotlib, seaborn e openpyxl
+- Jupyter Notebook
+
+## O que eu aprendi
+
+Estou aprendendo Python e análise de dados. Neste projeto, pratiquei leitura e limpeza de dados, groupby, tabelas dinâmicas e gráficos. Também aprendi a organizar o trabalho em notebooks e scripts, e a documentar o que foi feito.
